@@ -252,6 +252,17 @@
     object-fit: contain;
     object-position: top center;
   }
+  .episode-media-stack {
+    min-width: 0;
+    border-inline-start: 1px solid var(--border);
+  }
+  .episode-media-stack .episode-media {
+    border-left: 0;
+    height: auto;
+  }
+  .episode-media-stack .audio-column {
+    border-top: 1px solid var(--border);
+  }
   .episode-media-empty {
     align-items: center;
     justify-content: center;
@@ -290,6 +301,7 @@
       aspect-ratio: 16 / 9;
       height: auto;
     }
+    .episode-media-stack { border-inline-start: 0; }
     .audio-column + .audio-column {
       border-left: 0;
       border-top: 1px solid var(--border);
@@ -508,24 +520,26 @@
           </audio>
         </div>
       </div>
-      <figure class="episode-media">
-        <a href="sck01.png"><img src="sck01.png" alt="生命塑造第一講"></a>
-      </figure>
-      <div class="audio-column audio-column-full">
-        <div class="audio-column-title">直奔标杆 第06-10章</div>
-        <div class="audio-chapter">第 6 章&nbsp;<a class="chip chip-reader" href="https://drive.google.com/file/d/1VusgwEsVpSc3eBBDq4NdulpRl6LJm9J0/view?usp=drive_link">苏平朗读</a></div>
-        <div class="links-row">
-          <audio class="audio-player" controls preload="none">
-            <source src="https://lrf-hk.oss-cn-hongkong.aliyuncs.com/audio/sck/pdc06-suping.m4a" type="audio/mp4">
-            Your browser does not support audio playback.
-          </audio>
-        </div>
-        <div class="audio-chapter">第 7 章&nbsp;<a class="chip chip-reader" href="https://drive.google.com/file/d/1L9NAmrXr_5jqNvD2PYrC2UpI2EgsiOuo/view?usp=drive_link">苏平朗读</a></div>
-        <div class="links-row">
-          <audio class="audio-player" controls preload="none">
-            <source src="https://lrf-hk.oss-cn-hongkong.aliyuncs.com/audio/sck/pdc07-suping.m4a" type="audio/mp4">
-            Your browser does not support audio playback.
-          </audio>
+      <div class="episode-media-stack">
+        <figure class="episode-media">
+          <a href="sck01.png"><img src="sck01.png" alt="生命塑造第一講"></a>
+        </figure>
+        <div class="audio-column">
+          <div class="audio-column-title">直奔标杆 第06-10章</div>
+          <div class="audio-chapter">第 6 章&nbsp;<a class="chip chip-reader" href="https://drive.google.com/file/d/1VusgwEsVpSc3eBBDq4NdulpRl6LJm9J0/view?usp=drive_link">苏平朗读</a></div>
+          <div class="links-row">
+            <audio class="audio-player" controls preload="none">
+              <source src="https://lrf-hk.oss-cn-hongkong.aliyuncs.com/audio/sck/pdc06-suping.m4a" type="audio/mp4">
+              Your browser does not support audio playback.
+            </audio>
+          </div>
+          <div class="audio-chapter">第 7 章&nbsp;<a class="chip chip-reader" href="https://drive.google.com/file/d/1L9NAmrXr_5jqNvD2PYrC2UpI2EgsiOuo/view?usp=drive_link">苏平朗读</a></div>
+          <div class="links-row">
+            <audio class="audio-player" controls preload="none">
+              <source src="https://lrf-hk.oss-cn-hongkong.aliyuncs.com/audio/sck/pdc07-suping.m4a" type="audio/mp4">
+              Your browser does not support audio playback.
+            </audio>
+          </div>
         </div>
       </div>
     </div>
@@ -570,6 +584,13 @@
             Your browser does not support audio playback.
           </audio>
         </div>
+        <div class="audio-chapter">第 18 章&nbsp;<a class="chip chip-reader" href="pdl18-meimei.m4a">梅玫朗读</a></div>
+        <div class="links-row">
+          <audio class="audio-player" controls preload="none">
+            <source src="pdl18-meimei.m4a" type="audio/mp4">
+            Your browser does not support audio playback.
+          </audio>
+        </div>
       </div>
       <figure class="episode-media">
         <a href="sck02.png"><img src="sck02.png" alt="生命塑造第二講"></a>
@@ -599,6 +620,31 @@
       </div>
       <figure class="episode-media">
         <a href="sck03.jpg"><img src="sck03.jpg" alt="生命塑造第三講：团契即委身"></a>
+      </figure>
+    </div>
+  </article>
+
+  <article class="episode">
+    <div class="episode-grid">
+      <div class="episode-copy">
+        <div class="episode-header">
+          <span class="episode-num">第 四 講</span>
+          <div>
+            <div class="episode-title">门训像主：从认识真理到生命成长</div>
+            <div class="episode-speaker">朱建忠牧师</div>
+          </div>
+        </div>
+        <div class="links-row">
+          <a class="chip chip-video" href="https://www.youtube.com/watch?v=x0_iYMjnRJI">视频</a>
+          <a class="chip chip-audio" href="sck04-aud.m4a">音频</a>
+          <audio class="audio-player" controls preload="none">
+            <source src="sck04-aud.m4a" type="audio/mp4">
+            Your browser does not support audio playback.
+          </audio>
+        </div>
+      </div>
+      <figure class="episode-media">
+        <a href="sck04.jpg"><img src="sck04.jpg" alt="生命塑造第四講：门训像主，从认识真理到生命成长"></a>
       </figure>
     </div>
   </article>
