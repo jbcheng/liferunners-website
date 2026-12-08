@@ -163,7 +163,7 @@ const latestHighlights = {
     {
       title: 'Devotional Resource',
       summary: 'Daily Devotion | Ezra, Nehemiah, Esther',
-      link: '/media/audio/ot15/ezra.html',
+      link: '/media/audio/ot17/esth.html',
       badge: 'New Resources',
       image: {
         src: '/media/audio/thisday.png',
@@ -225,7 +225,7 @@ const latestHighlights = {
     {
       title: '灵修资源 (2026年 9月-)',
       summary: '每日读经 ｜ 以斯拉记 尼希米记 以斯帖记',
-      link: '/media/audio/ot15/ezra.html',
+      link: '/media/audio/ot17/esth.html',
       badge: '最新资源',
       image: {
         src: '/media/audio/thisday.png',
