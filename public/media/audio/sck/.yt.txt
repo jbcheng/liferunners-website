@@ -3,6 +3,6 @@ sck01: https://www.youtube.com/watch?v=fthoXH69EJ8
 sck02: https://www.youtube.com/watch?v=9F87ApyHEgs
 sck03: https://www.youtube.com/watch?v=-G0smTDTNSE
 sck04: https://www.youtube.com/watch?v=x0_iYMjnRJI
-sck05: 
+sck05: https://www.youtube.com/watch?v=V0M1ZXfOWkE
 sck06: 
 sck07: 
