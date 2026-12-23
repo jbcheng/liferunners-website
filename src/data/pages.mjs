@@ -767,10 +767,6 @@ export const pages = [
               <p>Assists in day-to-day affairs and is responsible for the maintenance of overall organizational records.</p>
             </article>
             <article class="card">
-              <h3>Shulin Cui, Board Member</h3>
-              <p>Finance Consultant ensuring compliance, audits, and transparent reporting.</p>
-            </article>
-            <article class="card">
               <h3>Mei Mei, Board Member</h3>
               <p>Public Relation Specialist.</p>
             </article>            
@@ -783,8 +779,12 @@ export const pages = [
               <p>Prayer, Devotion, Worship.</p>
             </article>
             <article class="card">
+              <h3>Jin Shu, Board Member</h3>
+              <p>Caring, Exercising, Evengelizing</p>
+            </article>
+            <article class="card">
               <h3>Jia-bing Cheng, Board Member</h3>
-              <p>Technical Team Lead.</p>
+              <p>Technical Team Lead, Payroll.</p>
             </article>
           </div>
         `
@@ -832,10 +832,6 @@ export const pages = [
               <p>协助主席处理日常事务，并负责整体组织记录的维护。</p>
             </article>
             <article class="card">
-              <h3>崔树林，董事会成员</h3>
-              <p>非营利财务顾问，负责法规、稽核与透明汇报。</p>
-            </article>
-            <article class="card">
               <h3>梅枚，董事会成员</h3>
               <p>公共关系专员。</p>
             </article>
@@ -848,8 +844,12 @@ export const pages = [
               <p>祷告灵修，敬拜赞美。</p>
             </article>
             <article class="card">
+              <h3>舒进, 董事会成员</h3>
+              <p>关怀，操练身体，宣教。</</p>
+            </article>
+            <article class="card">
               <h3>程嘉彬，董事会成员</h3>
-              <p>技术团队负责人。</p>
+              <p>技术团队负责人，出纳 。</p>
             </article>
           </div>
         `
